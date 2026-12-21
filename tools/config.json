@@ -1,0 +1,33 @@
+{
+ "n": 3604,
+ "name": "Compass & Bearings Field Practice Coach",
+ "function": "plans a gentle field-practice routine for compass legs: sessions, waypoints, review time and a 4-week goal",
+ "palette": "#f59e0b",
+ "layout": "dial",
+ "port": 36040,
+ "defaults": [
+  3.0,
+  45.0,
+  8.0,
+  25.0
+ ],
+ "result": [
+  2.25,
+  24.0,
+  33.75,
+  12.0
+ ],
+ "inputs": [
+  "Practice sessions per week",
+  "Minutes per session",
+  "Waypoints per session",
+  "Review share (%)"
+ ],
+ "outputs": [
+  "Practice hours per week",
+  "Waypoints per week",
+  "Review minutes per week",
+  "4-week sessions goal"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"60\" r=\"46\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"8\"/><path d=\"M60 22 L72 60 L60 98 L48 60Z\" fill=\"#f59e0b\"/><path d=\"M22 60 H98\" stroke=\"#f59e0b\" stroke-width=\"4\" opacity=\".6\"/></svg>"
+}
